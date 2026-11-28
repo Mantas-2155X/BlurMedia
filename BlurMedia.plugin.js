@@ -71,11 +71,11 @@ module.exports = (_ => {
                         filter: blur(0px) !important;
                     }
 
-                    [data-testid="discord-web-video-player-frame"] video {
+                    [class*="message"] [data-testid="discord-web-video-player-frame"] video {
                         filter: blur(50px) !important;
                     }
 
-                    [data-testid="discord-web-video-player-frame"]:hover video {
+                    [class*="message"] [data-testid="discord-web-video-player-frame"]:hover video {
                         filter: blur(0px) !important;
                     }
                 `;
