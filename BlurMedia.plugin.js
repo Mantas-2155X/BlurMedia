@@ -71,6 +71,14 @@ module.exports = (_ => {
                         filter: blur(0px) !important;
                     }
 
+                    .blur video {
+                        filter: blur(50px) !important;
+                    }
+
+                    .blur:hover video {
+                        filter: blur(0px) !important;
+                    }
+
                     [class*="message"] [data-testid="discord-web-video-player-frame"] video {
                         filter: blur(50px) !important;
                     }
